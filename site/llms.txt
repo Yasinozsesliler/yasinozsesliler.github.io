@@ -8,12 +8,11 @@ OZS Studio is an independent mobile game studio from Türkiye (https://ozsstudio
 
 - iPhone (App Store): https://apps.apple.com/app/id6823537918
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.yolmma.game
-- Play in the browser: https://mma-five-psi.vercel.app/
 - Developer: OZS Studio (https://www.instagram.com/ozseslilergames/)
 
 ## Key facts
 - Genre: MMA / combat sports career simulator, manager game
-- Platforms: iPhone (App Store), Android (Google Play), web browser
+- Platforms: iPhone (App Store), Android (Google Play)
 - Price: Free; optional cosmetic packs, no pay-to-win
 - Offline: Playable offline
 - Languages: English and 10 more languages
@@ -43,9 +42,6 @@ Yes. Next to the MMA career there are boxing, muay thai, grappling and wrestling
 
 ### Does YOL use real fighters or real promotions?
 No. All promotions, people and brands in the game are fictional.
-
-### Can I play YOL on PC?
-Yes, there is a browser version at https://mma-five-psi.vercel.app. The best experience is on a phone.
 
 ## Pages
 - English: https://ozsstudio.dev/mma-game
