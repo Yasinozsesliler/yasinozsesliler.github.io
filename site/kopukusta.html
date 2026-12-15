@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Köpük Usta: Oto Yıkama – İndir</title>
+<meta property="og:title" content="Köpük Usta: Oto Yıkama">
+<meta property="og:description" content="Çamuru sil, köpükle, parlat. Hurdayı efsaneye dönüştür. Ücretsiz indir.">
+<meta property="og:image" content="https://ozsstudio.dev/img/kp-yikama.webp">
+<link rel="icon" href="/favicon.png">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(180deg,#13243a,#0b1420);color:#eaf2fb;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+.c{padding:28px 20px;max-width:360px}
+img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+h1{font-size:22px;margin:16px 0 4px;color:#7dd3fc}p{margin:0 0 22px;color:#c3d4e6;font-size:14px}
+a.b{display:block;margin:10px 0;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;color:#06233a;background:linear-gradient(180deg,#bae6fd,#38bdf8);box-shadow:0 4px 0 #0c4a6e}
+a.b.x{opacity:.45;pointer-events:none}
+small{display:block;margin-top:18px;color:#8a9bb0;font-size:12px}
+</style>
+</head>
+<body>
+<div class="c">
+<img src="/img/kp-icon.png" alt="Köpük Usta simgesi">
+<h1>Köpük Usta: Oto Yıkama</h1>
+<p>Mağazaya yönlendiriliyorsun…</p>
+<a class="b" id="as" href="https://apps.apple.com/tr/app/id6846560283">App Store'dan indir</a>
+<a class="b" id="gp" href="https://play.google.com/store/apps/details?id=com.ozsstudio.kopukusta">Google Play'den indir</a>
+<small>OZS Studio</small>
+</div>
+<script>
+/* Tek link: ozsstudio.dev/kopukusta?c=kampanya&s=kaynak&m=tür  (örn. ?c=reklam_aralik&s=instagram&m=paid_social)
+   iPhone/iPad → App Store (ct = kampanya; pt = App Store Connect sağlayıcı kodu)
+   Android     → Google Play (utm etiketleri kurulum yönlendiricisiyle kampanya olarak düşer)
+   GP_YAYINDA: Köpük Usta Google Play'de yayına girince true yapılır. O zamana kadar Android'den gelen
+   ziyaretçi boş bir Play sayfasına gönderilmez, "Android'de çok yakında" mesajını görür. */
+(function(){
+  var GP_YAYINDA=false;
+  var PT=""; // App Store Connect sağlayıcı kodu (ör. 12345678)
+  var q=new URLSearchParams(location.search),clean=function(v,d){return (v||d).replace(/[^a-zA-Z0-9_\-.]/g,"").slice(0,40)};
+  var c=clean(q.get("c"),"genel"),s=clean(q.get("s"),"instagram"),m=clean(q.get("m"),"social");
+  var ref="utm_source="+s+"&utm_medium="+m+"&utm_campaign="+c;
+  var gp="https://play.google.com/store/apps/details?id=com.ozsstudio.kopukusta&referrer="+encodeURIComponent(ref);
+  var as="https://apps.apple.com/tr/app/id6846560283?ct="+encodeURIComponent((s+"_"+c).slice(0,40))+(PT?"&pt="+PT+"&mt=8":"");
+  var gpA=document.getElementById("gp"),asA=document.getElementById("as"),p=document.querySelector("p");
+  gpA.href=gp;asA.href=as;
+  if(!GP_YAYINDA){gpA.textContent="Google Play — çok yakında";gpA.className="b x";gpA.removeAttribute("href");}
+  var ua=navigator.userAgent||"",ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(ios)location.replace(as);
+  else if(/Android/i.test(ua)){if(GP_YAYINDA)location.replace(gp);else p.textContent="Köpük Usta şimdilik iPhone'da. Android sürümü çok yakında Google Play'de!";}
+  else p.textContent="Telefonunla açarsan doğrudan mağazaya gider. Ya da aşağıdan seç:";
+})();
+</script>
+</body>
+</html>
