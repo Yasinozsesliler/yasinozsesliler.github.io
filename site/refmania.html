@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Refmania: Hakem Simülatörü – İndir</title>
+<meta property="og:title" content="Refmania: Futbol Hakemi Simülatörü">
+<meta property="og:description" content="Düdük sende: canlı maçta ofsaytı, penaltıyı, kartı sen ver. Ücretsiz indir.">
+<meta property="og:image" content="https://ozsstudio.dev/img/rf-icon.png">
+<link rel="icon" href="/favicon.png">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(180deg,#0f2a1c,#0a1712);color:#eef5f0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+.c{padding:28px 20px;max-width:360px}
+img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+h1{font-size:22px;margin:16px 0 4px;color:#facc15}p{margin:0 0 22px;color:#d3e3d9;font-size:14px}
+a.b{display:block;margin:10px 0;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;color:#1a1300;background:linear-gradient(180deg,#fde047,#eab308);box-shadow:0 4px 0 #6b5200}
+small{display:block;margin-top:18px;color:#8a8a94;font-size:12px}
+</style>
+</head>
+<body>
+<div class="c">
+<img src="/img/rf-icon.png" alt="Refmania simgesi">
+<h1>Refmania: Hakem Simülatörü</h1>
+<p>Mağazaya yönlendiriliyorsun…</p>
+<a class="b" id="gp" href="https://play.google.com/store/apps/details?id=com.sonduduk.hakem">Google Play'den indir</a>
+<a class="b" id="as" href="https://apps.apple.com/app/id6835052862">App Store'dan indir</a>
+<small>OZS Studio</small>
+</div>
+<script>
+/* Tek link: ?c=kampanya&s=kaynak&m=tür  (örn. ?c=yilbasi&s=instagram&m=paid_social)
+   Android → Google Play (utm etiketleri kurulum yönlendiricisiyle Firebase'e kampanya olarak düşer)
+   iPhone  → App Store (ct = kampanya; pt = App Store Connect sağlayıcı kodu, App Store Connect › Analiz › Kaynaklar'da görünür) */
+(function(){
+  var PT=""; // App Store Connect sağlayıcı kodu (ör. 12345678). Boşsa iOS kampanyası App Store Connect'te ayrı sayılmaz.
+  var q=new URLSearchParams(location.search),clean=function(v,d){return (v||d).replace(/[^a-zA-Z0-9_\-.]/g,"").slice(0,40)};
+  var c=clean(q.get("c"),"genel"),s=clean(q.get("s"),"instagram"),m=clean(q.get("m"),"social");
+  var ref="utm_source="+s+"&utm_medium="+m+"&utm_campaign="+c;
+  var gp="https://play.google.com/store/apps/details?id=com.sonduduk.hakem&referrer="+encodeURIComponent(ref);
+  var as="https://apps.apple.com/app/id6835052862?ct="+encodeURIComponent((s+"_"+c).slice(0,40))+(PT?"&pt="+PT+"&mt=8":"");
+  document.getElementById("gp").href=gp;document.getElementById("as").href=as;
+  var ua=navigator.userAgent||"",ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(/Android/i.test(ua))location.replace(gp);else if(ios)location.replace(as);
+  else document.querySelector("p").textContent="Telefonunla açarsan doğrudan mağazaya gider. Ya da aşağıdan seç:";
+})();
+</script>
+</body>
+</html>
