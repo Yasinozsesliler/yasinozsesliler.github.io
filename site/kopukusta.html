@@ -35,7 +35,7 @@ small{display:block;margin-top:18px;color:#8a9bb0;font-size:12px}
    GP_YAYINDA: Köpük Usta Google Play'de yayına girince true yapılır. O zamana kadar Android'den gelen
    ziyaretçi boş bir Play sayfasına gönderilmez, "Android'de çok yakında" mesajını görür. */
 (function(){
-  var GP_YAYINDA=false;
+  var GP_YAYINDA=true;
   var PT=""; // App Store Connect sağlayıcı kodu (ör. 12345678)
   var q=new URLSearchParams(location.search),clean=function(v,d){return (v||d).replace(/[^a-zA-Z0-9_\-.]/g,"").slice(0,40)};
   var c=clean(q.get("c"),"genel"),s=clean(q.get("s"),"instagram"),m=clean(q.get("m"),"social");
