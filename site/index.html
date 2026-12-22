@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>OZS Studio · Bağımsız mobil oyunlar</title>
-<meta name="description" content="OZS Studio'nun oyunları: YOL: Kafesten Kemere, Bit Pazarı ve Refmania. App Store ve Google Play'de ücretsiz.">
+<meta name="description" content="OZS Studio'nun oyunları: YOL: Kafesten Kemere, Bit Pazarı, Refmania ve Tek Sezon. App Store ve Google Play'de ücretsiz.">
 <meta name="theme-color" content="#0c0c0e">
 <link rel="canonical" href="https://ozsstudio.dev/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ozsstudio.dev/">
 <meta property="og:site_name" content="OZS Studio">
 <meta property="og:title" content="OZS Studio">
-<meta property="og:description" content="YOL: Kafesten Kemere, Bit Pazarı ve Refmania. Ücretsiz indir.">
+<meta property="og:description" content="YOL: Kafesten Kemere, Bit Pazarı, Refmania ve Tek Sezon. Ücretsiz indir.">
 <meta property="og:image" content="https://ozsstudio.dev/img/og.jpg">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -89,6 +89,15 @@ html{scroll-behavior:smooth}
 .rf h2 em{font-style:normal;display:block;font-size:.42em;color:#facc15;letter-spacing:.08em;margin-top:2px}
 .rf p.d{color:#d3e3d9}
 .rf .feats li{background:rgba(250,204,21,.09)}
+/* Tek Sezon */
+.ts{background:radial-gradient(70% 90% at 90% 50%,rgba(56,189,120,.22),transparent 70%),linear-gradient(135deg,#0e1f2e,#0a1220)}
+.ts .pill{background:#f5c542;color:#1a1400}
+.ts h2{font-family:"Archivo Black",Arial Black,sans-serif;font-size:clamp(32px,4.8vw,48px);letter-spacing:-.01em;text-transform:uppercase}
+.ts h2 em{font-style:normal;display:block;font-size:.42em;color:#f5c542;letter-spacing:.08em;margin-top:2px}
+.ts p.d{color:#d3dce9}
+.ts .feats li{background:rgba(245,197,66,.1)}
+.ts .st.beta-btn,.beta.ts{--acc:#f5c542;--acc-ink:#1a1400}
+.beta.ts{background:linear-gradient(135deg,#0e1f2e,#0a1220)}
 
 @media (max-width:860px){
   .game{grid-template-columns:1fr;padding:28px 20px 8px;text-align:center}
@@ -169,6 +178,7 @@ footer a{color:var(--muted)}
     <a href="#yol"><img src="/img/yol-icon.png" alt="" width="28" height="28">YOL</a>
     <a href="#bit-pazari"><img src="/img/bp-icon.png" alt="" width="28" height="28">Bit Pazarı</a>
     <a href="#refmania"><img src="/img/rf-icon.png" alt="" width="28" height="28">Refmania</a>
+    <a href="#tek-sezon"><img src="/img/ts-icon.png" alt="" width="28" height="28">Tek Sezon</a>
   </nav>
 </header>
 
@@ -252,8 +262,63 @@ footer a{color:var(--muted)}
       <img src="/img/rf-karar.webp" alt="" width="540" height="1170" loading="lazy">
     </div>
   </article>
+  <article class="game ts" id="tek-sezon">
+    <div class="info">
+      <div class="gh">
+        <img src="/img/ts-icon.png" alt="Tek Sezon simgesi" width="84" height="84">
+        <div><span class="pill">FUTBOLCU KARİYERİ</span><h2>Tek Sezon<em>TEK KARİYER. TEK ŞANS.</em></h2></div>
+      </div>
+      <p class="d">Amatör ligden Avrupa'ya. 3D maçlarda golü sen at, hocanın güvenini kazan, sözleşmeni pazarlık et, Altın Top gecesinde sahneye çık.</p>
+      <ul class="feats"><li>⚽ 3D maç pozisyonları</li><li>📱 Klip ve Tribün</li><li>🏆 Altın Top</li><li>♾️ Kariyer Modu</li></ul>
+      <div class="stores">
+        <a class="st soon" aria-disabled="true" tabindex="-1">
+          <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.32-3.54zM14.18 6.12c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+          <span><small>App Store</small><b>Çok yakında</b></span>
+        </a>
+        <a class="st beta-btn" href="#beta-tek-sezon" aria-label="Tek Sezon Android kapalı betasına katıl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.4l.1-.1L14.6 12 4.7 2.5c-.3-.2-.7 0-.7.3z" fill="#34a853"/><path d="M17.9 8.8 14.6 12l3.3 3.2 3.4-1.9c.9-.5.9-1.8 0-2.3z" fill="#fbbc04"/><path d="M4.7 21.5c.2.1.4.1.6 0l12.6-7.3-3.3-3.2z" fill="#ea4335"/><path d="M4.7 2.5 14.6 12l3.3-3.2L5.3 2.5c-.2-.1-.4-.1-.6 0z" fill="#4285f4"/></svg>
+          <span><small>Google Play · Android</small><b>Betaya katıl</b></span>
+        </a>
+      </div>
+    </div>
+    <div class="shots" aria-hidden="true">
+      <img src="/img/ts-menu.webp" alt="" width="540" height="1080" loading="lazy">
+      <img src="/img/ts-mac.webp" alt="" width="540" height="1080">
+      <img src="/img/ts-futbolgram.webp" alt="" width="540" height="1080" loading="lazy">
+    </div>
+  </article>
 
-
+  <section class="beta ts" id="beta-tek-sezon">
+    <div>
+      <span class="bpill"><i></i>ANDROID KAPALI BETA</span>
+      <h3>Tek Sezon'u Google Play'de herkesten önce oyna</h3>
+      <p class="bl">Ücretsiz. Formu Google Play'de kullandığın Gmail ile doldur, seni test listesine ekleyelim.</p>
+      <ol class="steps">
+        <li><span><strong>Formu doldur</strong>, Gmail adresin Play Store hesabın olsun.</span></li>
+        <li><span>Test listesine eklenince <strong>katılım linkini e-postayla</strong> gönderiyoruz.</span></li>
+        <li><span>Linkte <strong>“Test kullanıcısı ol”</strong> de, oyunu Play Store'dan indir.</span></li>
+        <li><span><strong>14 gün</strong> uygulamayı telefonunda tut, ara ara oyna.</span></li>
+      </ol>
+    </div>
+    <div class="bform">
+      <form class="beta-form" novalidate>
+        <input type="hidden" name="game" value="tek-sezon">
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="ref">
+        <label class="hp" aria-hidden="true">Web sitesi <input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="f"><label for="ts-name">Adın</label><input id="ts-name" name="name" autocomplete="given-name" maxlength="60"><div class="msg">Adını yazar mısın?</div></div>
+        <div class="f"><label for="ts-email">Gmail adresin <span>(Google Play hesabın)</span></label><input id="ts-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="ornek@gmail.com"><div class="msg">Geçerli bir e-posta yaz.</div></div>
+        <div class="row">
+          <div class="f"><label for="ts-device">Telefon <span>(isteğe bağlı)</span></label><input id="ts-device" name="device" maxlength="60" placeholder="ör. Samsung A55"></div>
+          <div class="f"><label for="ts-ig">Instagram <span>(isteğe bağlı)</span></label><input id="ts-ig" name="instagram" maxlength="60" placeholder="@kullaniciadi"></div>
+        </div>
+        <label class="chk"><input type="checkbox" name="android" value="1"><span>Android telefon kullanıyorum.</span></label>
+        <label class="chk"><input type="checkbox" name="consent" value="1"><span>E-posta adresimin beta daveti için kullanılmasını kabul ediyorum (<a href="/tek-sezon/privacy.html">gizlilik</a>).</span></label>
+        <button type="submit">Betaya katıl ⚽</button>
+        <div class="formerr"></div>
+      </form>
+      <div class="done"><div class="ok">✓</div><h4>Kaydın alındı!</h4><p>Test listesine eklenince Gmail adresine katılım linkini göndereceğiz. Spam klasörünü de kontrol et.</p></div>
+    </div>
+  </section>
 
 </main>
 
@@ -266,8 +331,11 @@ footer a{color:var(--muted)}
       <a href="https://bitpazari.vercel.app">Bit Pazarı</a>
       <a href="/son-duduk/support.html">Refmania Destek</a>
       <a href="/son-duduk/privacy.html">Refmania Gizlilik</a>
+      <a href="/tek-sezon/support.html">Tek Sezon Destek</a>
+      <a href="/tek-sezon/privacy.html">Tek Sezon Gizlilik</a>
     </nav>
   </div>
 </footer>
+<script src="/beta/beta.js"></script>
 </body>
 </html>
