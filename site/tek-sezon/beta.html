@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tek Sezon: Futbolcu Kariyeri – Android Kapalı Beta</title>
+<meta name="description" content="Tek Sezon: Futbolcu Kariyeri Android kapalı betasına katıl. 3D maçlar, Klip ve Tribün, Kariyer Modu. Ücretsiz.">
+<meta property="og:title" content="Tek Sezon Android kapalı betasına katıl">
+<meta property="og:description" content="Amatör ligden Avrupa'ya, tek kariyer tek şans. Oyunu Google Play'de herkesten önce oyna.">
+<meta property="og:image" content="https://ozsstudio.vercel.app/img/ts-og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="/img/ts-icon.png">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0}
+html{background:#0b1220}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#e8eefc;background:#0b1220;background:radial-gradient(1200px 600px at 50% -10%,#1c3a2a 0%,#0b1220 60%) fixed}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+.top{display:flex;align-items:center;gap:14px}
+.top img{width:64px;height:64px;border-radius:16px;box-shadow:0 6px 20px #0008}
+.top b{display:block;font-size:20px;letter-spacing:.2px}
+.top small{color:#9fb0cc}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:26px 0 10px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:#f5c542}
+.lead{color:#c3cee3;max-width:620px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.beta{order:-1;position:static}}
+.grid>*{min-width:0}
+.shots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.shots img{width:180px;height:360px;object-fit:cover;border-radius:18px;scroll-snap-align:start;flex:none;border:1px solid #ffffff1a;box-shadow:0 10px 30px #0009}
+ul.f{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+ul.f li{background:#ffffff0d;border:1px solid #ffffff14;border-radius:14px;padding:12px 14px}
+ul.f li b{color:#f5c542}
+.beta{background:#111a2e;border:1px solid #ffffff1f;border-radius:20px;padding:22px;box-shadow:0 20px 50px #0008;position:sticky;top:16px}
+.beta h2{margin:0 0 4px;font-size:22px}
+.beta p.s{margin:0 0 16px;color:#9fb0cc;font-size:14px}
+.f{display:block;margin:0 0 12px}
+.f span{display:block;font-size:13px;color:#b7c4dc;margin-bottom:4px}
+.f input{width:100%;padding:12px 13px;border-radius:12px;border:1px solid #2a3a5c;background:#0b1325;color:#fff;font-size:16px}
+.f input:focus{outline:2px solid #f5c542;border-color:transparent}
+.f.err input{border-color:#ff5a5a}
+.f .e{display:none;color:#ff7a7a;font-size:12px;margin-top:4px}
+.f.err .e{display:block}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#c3cee3;margin:8px 0;cursor:pointer}
+.chk input{margin-top:3px;width:18px;height:18px;accent-color:#f5c542;flex:none}
+.chk.err{color:#ff7a7a}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button{width:100%;margin-top:12px;padding:14px;border:0;border-radius:14px;background:linear-gradient(180deg,#ffd45a,#e9b22b);color:#1a1400;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 8px 22px #e9b22b40}
+button:disabled{opacity:.6;cursor:wait}
+.formerr{display:none;color:#ff7a7a;font-size:14px;margin-top:10px}
+.ok{display:none;text-align:center;padding:10px 0}
+.ok .big{font-size:44px}
+.ok h2{margin:6px 0}
+.beta.sent form{display:none}
+.beta.sent .ok{display:block}
+.steps{margin:34px 0 0;color:#c3cee3}
+.steps h3{color:#fff;margin:0 0 8px}
+.steps ol{margin:0;padding-left:20px}
+footer{margin-top:40px;color:#7f8fab;font-size:13px}
+footer a{color:#9fb0cc}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="/img/ts-icon.png" alt="Tek Sezon ikon" width="64" height="64">
+    <div><b>Tek Sezon: Futbolcu Kariyeri</b><small>OZS Studio · Android kapalı beta</small></div>
+  </div>
+
+  <h1>Google Play'de <em>herkesten önce</em> oyna.</h1>
+  <p class="lead">Amatör ligden Avrupa'ya tek kariyer, tek şans. Android kapalı betasına katıl, oyunu ücretsiz indir, fikrinle oyunu birlikte şekillendirelim.</p>
+
+  <div class="grid">
+    <section>
+      <div class="shots">
+        <img src="/img/ts-menu.webp" alt="Tek Sezon ana menü" loading="lazy">
+        <img src="/img/ts-mac.webp" alt="3D maç pozisyonu" loading="lazy">
+        <img src="/img/ts-futbolgram.webp" alt="Futbolgram sosyal medya" loading="lazy">
+      </div>
+      <ul class="f">
+        <li><b>3D maç pozisyonları:</b> Kontra atak, dar açı, rövaşata, frikik. Golü sen atarsın.</li>
+        <li><b>Klip ve Tribün:</b> Gollerin videoya dönüşür, taraftar seni konuşur.</li>
+        <li><b>Kariyer Modu:</b> İstersen tek sezon, istersen 38 yaşına kadar kariyer.</li>
+        <li><b>Altın Top, Avrupa kupası, sözleşme pazarlığı</b> ve kaptanlık.</li>
+      </ul>
+      <div class="steps">
+        <h3>Nasıl çalışıyor?</h3>
+        <ol>
+          <li>Formu Google Play'de kullandığın Gmail adresinle doldur.</li>
+          <li>Seni test listesine ekleyip katılım linkini e-postayla gönderiyoruz.</li>
+          <li>Linke tıkla, “Test kullanıcısı ol” de, oyunu Play Store'dan indir.</li>
+          <li>14 gün boyunca uygulamayı telefonunda tut ve ara ara oyna.</li>
+        </ol>
+      </div>
+    </section>
+
+    <aside class="beta" id="katil">
+      <form class="beta-form" novalidate>
+        <h2>Betaya katıl</h2>
+        <p class="s">Ücretsiz. Sadece Android telefonlar için.</p>
+        <input type="hidden" name="game" value="tek-sezon">
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium">
+        <input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content">
+        <input type="hidden" name="ref">
+        <label class="hp" aria-hidden="true">Web sitesi <input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="f"><span>Adın</span><input name="name" autocomplete="given-name" maxlength="60" required><em class="e">Adını yazar mısın?</em></label>
+        <label class="f"><span>Gmail adresin (Google Play hesabın)</span><input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="ornek@gmail.com" required><em class="e">Geçerli bir e-posta yaz.</em></label>
+        <label class="f"><span>Telefon modelin (isteğe bağlı)</span><input name="device" maxlength="60" placeholder="ör. Samsung A55"></label>
+        <label class="f"><span>Instagram kullanıcı adın (isteğe bağlı)</span><input name="instagram" maxlength="60" placeholder="@kullaniciadi"></label>
+        <label class="chk"><input type="checkbox" name="android" value="1"><span>Android telefon kullanıyorum.</span></label>
+        <label class="chk"><input type="checkbox" name="consent" value="1"><span>E-posta adresimin beta daveti için kullanılmasını kabul ediyorum (<a href="privacy.html" style="color:#f5c542">gizlilik</a>).</span></label>
+        <button type="submit">Betaya katıl ⚽</button>
+        <div class="formerr"></div>
+      </form>
+      <div class="ok">
+        <div class="big">✅</div>
+        <h2>Kaydın alındı!</h2>
+        <p>Seni test listesine ekleyince Gmail adresine katılım linkini göndereceğiz. Spam klasörünü de kontrol etmeyi unutma.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>© OZS Studio · <a href="support.html">Destek</a> · <a href="privacy.html">Gizlilik</a> · <a href="https://apps.apple.com/app/id6848154110">iPhone'da oyna</a></footer>
+</main>
+<script src="/beta/beta.js"></script>
+</body>
+</html>
