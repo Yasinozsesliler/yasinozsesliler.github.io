@@ -18,7 +18,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2c14e'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='24' text-anchor='middle' fill='%230c0c0e'%3EOZS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cinzel:wght@900&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cinzel:wght@900&family=Grenze:wght@800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0c0c0e;--fg:#f4f2ee;--muted:#9a9aa3;--line:rgba(255,255,255,.08);--gold:#f2c14e}
 *{box-sizing:border-box}
@@ -98,6 +98,14 @@ html{scroll-behavior:smooth}
 .ts .feats li{background:rgba(245,197,66,.1)}
 .ts .st.beta-btn,.beta.ts{--acc:#f5c542;--acc-ink:#1a1400}
 .beta.ts{background:linear-gradient(135deg,#0e1f2e,#0a1220)}
+.kb{background:radial-gradient(60% 80% at 88% 55%,rgba(230,92,40,.24),transparent 70%),radial-gradient(50% 60% at 10% 0%,rgba(84,184,174,.12),transparent 70%),linear-gradient(140deg,#16302b,#0c1a18)}
+.kb .pill{background:#c8372d;color:#fff4e2}
+.kb h2{font-family:Grenze,Georgia,serif;font-weight:800;font-size:clamp(38px,5.4vw,56px);line-height:.95;color:#f6d38a;text-shadow:0 2px 0 #5a1d12}
+.kb h2 em{font-style:normal;display:block;font-family:Nunito,sans-serif;font-weight:900;font-size:.3em;color:#ffb27a;letter-spacing:.1em;margin-top:6px;text-shadow:none}
+.kb p.d{color:#dbe5dc}.kb p.d a{color:#f6d38a}
+.kb .feats li{background:rgba(246,211,138,.1)}
+.kb .st.beta-btn,.beta.kb{--acc:#e5a93c;--acc-ink:#2a1208}
+.beta.kb{background:linear-gradient(140deg,#16302b,#0c1a18)}
 
 @media (max-width:860px){
   .game{grid-template-columns:1fr;padding:28px 20px 8px;text-align:center}
@@ -179,6 +187,7 @@ footer a{color:var(--muted)}
     <a href="#bit-pazari"><img src="/img/bp-icon.png" alt="" width="28" height="28">Bit Pazarı</a>
     <a href="#refmania"><img src="/img/rf-icon.png" alt="" width="28" height="28">Refmania</a>
     <a href="#tek-sezon"><img src="/img/ts-icon.png" alt="" width="28" height="28">Tek Sezon</a>
+    <a href="#khanborn"><img src="/img/kb-icon.png" alt="" width="28" height="28">Khanborn</a>
   </nav>
 </header>
 
@@ -320,6 +329,64 @@ footer a{color:var(--muted)}
     </div>
   </section>
 
+  <article class="game kb" id="khanborn">
+    <div class="info">
+      <div class="gh">
+        <img src="/img/kb-icon.png" alt="Khanborn simgesi" width="84" height="84">
+        <div><span class="pill">MİTOLOJİ AKSİYON RPG</span><h2>Khanborn<em>EFSANELERİN KAPILARI AÇILDI</em></h2></div>
+      </div>
+      <p class="d">Obanı kur, alplerini topla, Tepegöz'den Erlik'in yaratıklarına kadar efsane canavarları avla. Türk, İskandinav, Mısır ve Yunan diyarlarında akın akın ilerle; internetsiz de oynanır.</p>
+      <ul class="feats"><li>⚔️ Tek elle aksiyon</li><li>🏕️ Oba ve alpler</li><li>🐺 Talan modu</li><li>🗺️ 4 mitoloji diyarı</li><li>❄️ Yılbaşı Şenliği</li></ul>
+      <div class="stores">
+        <a class="st" href="https://apps.apple.com/tr/app/id6850569705" aria-label="Khanborn'u App Store'dan indir">
+          <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.32-3.54zM14.18 6.12c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+          <span><small>App Store'dan</small><b>İndir</b></span>
+        </a>
+        <a class="st beta-btn" href="#beta-khanborn" aria-label="Khanborn Android kapalı betasına katıl">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.4l.1-.1L14.6 12 4.7 2.5c-.3-.2-.7 0-.7.3z" fill="#34a853"/><path d="M17.9 8.8 14.6 12l3.3 3.2 3.4-1.9c.9-.5.9-1.8 0-2.3z" fill="#fbbc04"/><path d="M4.7 21.5c.2.1.4.1.6 0l12.6-7.3-3.3-3.2z" fill="#ea4335"/><path d="M4.7 2.5 14.6 12l3.3-3.2L5.3 2.5c-.2-.1-.4-.1-.6 0z" fill="#4285f4"/></svg>
+          <span><small>Google Play · Android</small><b>Betaya katıl</b></span>
+        </a>
+      </div>
+    </div>
+    <div class="shots" aria-hidden="true">
+      <img src="/img/kb-koy.webp" alt="" width="540" height="1173" loading="lazy">
+      <img src="/img/kb-oba.webp" alt="" width="540" height="1173">
+      <img src="/img/kb-akin.webp" alt="" width="540" height="1173" loading="lazy">
+    </div>
+  </article>
+
+  <section class="beta kb" id="beta-khanborn">
+    <div>
+      <span class="bpill"><i></i>ANDROID KAPALI BETA</span>
+      <h3>Khanborn'u Google Play'de herkesten önce oyna</h3>
+      <p class="bl">Ücretsiz. Formu Google Play'de kullandığın Gmail ile doldur, seni test listesine ekleyelim.</p>
+      <ol class="steps">
+        <li><span><strong>Formu doldur</strong>, Gmail adresin Play Store hesabın olsun.</span></li>
+        <li><span>Test listesine eklenince <strong>katılım linkini e-postayla</strong> gönderiyoruz.</span></li>
+        <li><span>Linkte <strong>“Test kullanıcısı ol”</strong> de, oyunu Play Store'dan indir.</span></li>
+        <li><span><strong>14 gün</strong> uygulamayı telefonunda tut, ara ara oyna.</span></li>
+      </ol>
+    </div>
+    <div class="bform">
+      <form class="beta-form" novalidate>
+        <input type="hidden" name="game" value="khanborn">
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="ref">
+        <label class="hp" aria-hidden="true">Web sitesi <input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="f"><label for="kb-name">Adın</label><input id="kb-name" name="name" autocomplete="given-name" maxlength="60"><div class="msg">Adını yazar mısın?</div></div>
+        <div class="f"><label for="kb-email">Gmail adresin <span>(Google Play hesabın)</span></label><input id="kb-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="ornek@gmail.com"><div class="msg">Geçerli bir e-posta yaz.</div></div>
+        <div class="row">
+          <div class="f"><label for="kb-device">Telefon <span>(isteğe bağlı)</span></label><input id="kb-device" name="device" maxlength="60" placeholder="ör. Samsung A55"></div>
+          <div class="f"><label for="kb-ig">Instagram <span>(isteğe bağlı)</span></label><input id="kb-ig" name="instagram" maxlength="60" placeholder="@kullaniciadi"></div>
+        </div>
+        <label class="chk"><input type="checkbox" name="android" value="1"><span>Android telefon kullanıyorum.</span></label>
+        <label class="chk"><input type="checkbox" name="consent" value="1"><span>E-posta adresimin beta daveti için kullanılmasını kabul ediyorum (<a href="/khanborn/privacy.html">gizlilik</a>).</span></label>
+        <button type="submit">Betaya katıl ⚔️</button>
+        <div class="formerr"></div>
+      </form>
+      <div class="done"><div class="ok">✓</div><h4>Kaydın alındı!</h4><p>Test listesine eklenince Gmail adresine katılım linkini göndereceğiz. Spam klasörünü de kontrol et.</p></div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -333,6 +400,8 @@ footer a{color:var(--muted)}
       <a href="/son-duduk/privacy.html">Refmania Gizlilik</a>
       <a href="/tek-sezon/support.html">Tek Sezon Destek</a>
       <a href="/tek-sezon/privacy.html">Tek Sezon Gizlilik</a>
+      <a href="/khanborn/support.html">Khanborn Destek</a>
+      <a href="/khanborn/privacy.html">Khanborn Gizlilik</a>
     </nav>
   </div>
 </footer>
